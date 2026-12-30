@@ -228,24 +228,45 @@ Using properly aligned out-of-sample forecasts, we compare:
 
 We use chronological splitting, not random splitting: training period, validation period, out-of-sample test period, then separate calm and turbulent evaluation.
 
-## 10. Technology Stack
+## 10. Technology Stack and Requirements
 
-| Technology             | Application                     |
-| ---------------------- | ------------------------------- |
-| Python                 | Main programming language       |
-| Pandas                 | Data manipulation               |
-| NumPy                  | Numerical calculations          |
-| SciPy                  | Statistical computations        |
-| ARCH                   | GARCH modelling                 |
-| Statsmodels            | HAR-RV and statistical analysis |
-| Scikit-learn           | Preprocessing and evaluation    |
-| LightGBM               | Machine Learning                |
-| PyTorch                | LSTM development                |
-| Matplotlib             | Static visualisation            |
-| Plotly                 | Interactive charts              |
-| Streamlit              | Dashboard development           |
-| Jupyter / Google Colab | Experimentation                 |
-| Git & GitHub           | Version control                 |
+The project uses Python for data processing, statistical modelling, machine learning, evaluation and visualisation. The tools below are grouped by their role in the research workflow.
+
+### 10.1 Technology badges
+
+<div align="center">
+
+[![Python](https://img.shields.io/badge/Python-3.10%2B-3776AB?style=for-the-badge&logo=python&logoColor=white)](https://www.python.org/)
+[![Jupyter](https://img.shields.io/badge/Jupyter-Notebook-F37626?style=for-the-badge&logo=jupyter&logoColor=white)](https://jupyter.org/)
+[![Pandas](https://img.shields.io/badge/Pandas-Data%20Analysis-150458?style=for-the-badge&logo=pandas&logoColor=white)](https://pandas.pydata.org/)
+[![NumPy](https://img.shields.io/badge/NumPy-Numerical%20Computing-013243?style=for-the-badge&logo=numpy&logoColor=white)](https://numpy.org/)
+
+[![Scikit-learn](https://img.shields.io/badge/Scikit--learn-ML-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white)](https://scikit-learn.org/)
+[![LightGBM](https://img.shields.io/badge/LightGBM-Boosting-2E8B57?style=for-the-badge)](https://lightgbm.readthedocs.io/)
+[![PyTorch](https://img.shields.io/badge/PyTorch-LSTM-EE4C2C?style=for-the-badge&logo=pytorch&logoColor=white)](https://pytorch.org/)
+[![Matplotlib](https://img.shields.io/badge/Matplotlib-Visualisation-11557C?style=for-the-badge)](https://matplotlib.org/)
+
+</div>
+
+### 10.2 Core technology stack
+
+| Category | Technology | Role in this project |
+|---|---|---|
+| Programming language | **Python 3.10+** | Main language for the complete forecasting workflow |
+| Development environment | **Jupyter Notebook** | Experimentation, analysis and documenting model results |
+| Development environment | **Google Colab** | Optional cloud notebook environment |
+| Code editor | **Visual Studio Code** | Writing, organising and debugging Python code |
+| Data handling | **Pandas** | Loading, cleaning, joining and processing time-series data |
+| Numerical computing | **NumPy** | Return, variance and numerical calculations |
+| Statistical modelling | **ARCH** (`arch`) | Fitting GARCH-family volatility models |
+| Statistical modelling | **Statsmodels** | HAR-RV and supporting statistical time-series analysis |
+| Machine learning | **LightGBM** | Gradient-boosted decision-tree forecasting |
+| Deep learning | **PyTorch** | Building and training the LSTM model |
+| Preprocessing and metrics | **Scikit-learn** | Scaling, preprocessing and evaluation utilities |
+| Visualisation | **Matplotlib** | Time-series, forecast and model-comparison plots |
+| Visualisation | **Seaborn** | Statistical plots and heatmaps |
+| Scientific/statistical tools | **SciPy** | Statistical calculations and supporting tests |
+
 
 ## 11. Installation and Setup
 
