@@ -361,5 +361,12 @@ To ensure reliable scientific results:
 **Research Areas:** Financial Time Series, Statistical Modelling, Machine Learning, Deep Learning and Volatility Forecasting.
 
 ---
+Conclusion
+
+This project aims to develop a systematic comparison of statistical and machine learning models for forecasting financial market volatility.
+
+By considering different market regimes and incorporating India VIX, the project will investigate whether forecasting performance changes with market conditions and whether implied-volatility information improves prediction accuracy.
+
+The primary focus will be on the NIFTY 50 index and the Indian financial market.
 
 *This project is intended for academic research and financial forecasting evaluation. Its outputs are not investment recommendations.*
